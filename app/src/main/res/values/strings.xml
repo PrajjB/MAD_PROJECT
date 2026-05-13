@@ -1,0 +1,17 @@
+<resources>
+    <string name="app_name">Health Tracker</string>
+
+    <string-array name="gender_array">
+        <item>Male</item>
+        <item>Female</item>
+        <item>Other</item>
+    </string-array>
+
+    <string-array name="activity_level_array">
+        <item>Sedentary (Little or no exercise)</item>
+        <item>Lightly Active (Light exercise/sports 1-3 days/week)</item>
+        <item>Moderately Active (Moderate exercise/sports 3-5 days/week)</item>
+        <item>Very Active (Hard exercise/sports 6-7 days a week)</item>
+        <item>Extra Active (Very hard exercise/physical job)</item>
+    </string-array>
+</resources>

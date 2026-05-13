@@ -1,0 +1,279 @@
+<?xml version="1.0" encoding="utf-8"?>
+<LinearLayout xmlns:android="http://schemas.android.com/apk/res/android"
+    xmlns:app="http://schemas.android.com/apk/res-auto"
+    android:layout_width="match_parent"
+    android:layout_height="match_parent"
+    android:orientation="vertical"
+    android:background="#F4F7FB"
+    android:padding="18dp">
+
+    <!-- HEADER -->
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Health Dashboard"
+        android:textSize="34sp"
+        android:textStyle="bold"
+        android:textColor="#0F172A"
+        android:letterSpacing="0.02"
+        android:layout_marginBottom="4dp"/>
+
+    <TextView
+        android:layout_width="wrap_content"
+        android:layout_height="wrap_content"
+        android:text="Track your nutrition and wellness daily"
+        android:textSize="15sp"
+        android:textColor="#64748B"
+        android:layout_marginBottom="18dp"/>
+
+    <!-- TOP BUTTONS -->
+    <LinearLayout
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:orientation="horizontal"
+        android:layout_marginBottom="18dp">
+
+        <Button
+            android:id="@+id/btn_go_profile"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_weight="1"
+            android:layout_marginEnd="8dp"
+            android:text="Profile"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:backgroundTint="#2563EB"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="16dp"/>
+
+        <Button
+            android:id="@+id/btn_go_medication"
+            android:layout_width="0dp"
+            android:layout_height="54dp"
+            android:layout_weight="1"
+            android:layout_marginStart="8dp"
+            android:text="Reminders"
+            android:textAllCaps="false"
+            android:textStyle="bold"
+            android:backgroundTint="#0F172A"
+            android:textColor="#FFFFFF"
+            app:cornerRadius="16dp"/>
+
+    </LinearLayout>
+
+    <!-- CALORIE CARD -->
+    <androidx.cardview.widget.CardView
+        android:layout_width="match_parent"
+        android:layout_height="wrap_content"
+        android:layout_marginBottom="18dp"
+        app:cardCornerRadius="22dp"
+        app:cardElevation="4dp"
+        app:cardBackgroundColor="#FFFFFF">
+
+        <LinearLayout
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            android:orientation="vertical"
+            android:padding="22dp">
+
+            <TextView
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="Calorie Tracker"
+                android:textColor="#0F172A"
+                android:textStyle="bold"
+                android:textSize="22sp"/>
+
+            <TextView
+                android:id="@+id/tv_total_calories"
+                android:layout_width="wrap_content"
+                android:layout_height="wrap_content"
+                android:text="0 kcal"
+                android:textColor="#2563EB"
+                android:textStyle="bold"
+                android:textSize="52sp"
+                android:layout_gravity="center_horizontal"
+                android:layout_marginVertical="18dp"/>
+
+            <EditText
+                android:id="@+id/et_calorie_input"
+                android:layout_width="match_parent"
+                android:layout_height="54dp"
+                android:hint="Calories consumed"
+                android:background="#EEF2FF"
+                android:paddingStart="16dp"
+                android:paddingEnd="16dp"
+                android:inputType="number"
+                android:textColor="#0F172A"
+                android:textColorHint="#94A3B8"
+                android:layout_marginBottom="14dp"/>
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="horizontal">
+
+                <Button
+                    android:id="@+id/btn_add_calories"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:layout_marginEnd="8dp"
+                    android:text="Add"
+                    android:textAllCaps="false"
+                    android:textStyle="bold"
+                    android:backgroundTint="#2563EB"
+                    android:textColor="#FFFFFF"
+                    app:cornerRadius="14dp"/>
+
+                <Button
+                    android:id="@+id/btn_see_all_calories"
+                    android:layout_width="0dp"
+                    android:layout_height="52dp"
+                    android:layout_weight="1"
+                    android:layout_marginStart="8dp"
+                    android:text="History"
+                    android:textAllCaps="false"
+                    android:textStyle="bold"
+                    android:backgroundTint="#E2E8F0"
+                    android:textColor="#0F172A"
+                    app:cornerRadius="14dp"/>
+
+            </LinearLayout>
+
+        </LinearLayout>
+
+    </androidx.cardview.widget.CardView>
+
+    <!-- SCROLLABLE HEALTH SECTION -->
+    <ScrollView
+        android:layout_width="match_parent"
+        android:layout_height="0dp"
+        android:layout_weight="1"
+        android:layout_marginBottom="16dp">
+
+        <androidx.cardview.widget.CardView
+            android:layout_width="match_parent"
+            android:layout_height="wrap_content"
+            app:cardCornerRadius="22dp"
+            app:cardElevation="4dp"
+            app:cardBackgroundColor="#FFFFFF">
+
+            <LinearLayout
+                android:layout_width="match_parent"
+                android:layout_height="wrap_content"
+                android:orientation="vertical"
+                android:padding="22dp">
+
+                <TextView
+                    android:layout_width="wrap_content"
+                    android:layout_height="wrap_content"
+                    android:text="Health Check"
+                    android:textColor="#0F172A"
+                    android:textStyle="bold"
+                    android:textSize="22sp"
+                    android:layout_marginBottom="18dp"/>
+
+                <EditText
+                    android:id="@+id/et_activity_min"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:hint="Activity Duration (min)"
+                    android:background="#EEF2FF"
+                    android:paddingStart="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:inputType="number"/>
+
+                <EditText
+                    android:id="@+id/et_cal_burned"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:hint="Calories Burned"
+                    android:background="#EEF2FF"
+                    android:paddingStart="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:inputType="number"/>
+
+                <EditText
+                    android:id="@+id/et_bp_systolic"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:hint="Systolic BP"
+                    android:background="#EEF2FF"
+                    android:paddingStart="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:inputType="number"/>
+
+                <EditText
+                    android:id="@+id/et_bp_diastolic"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:hint="Diastolic BP"
+                    android:background="#EEF2FF"
+                    android:paddingStart="16dp"
+                    android:layout_marginBottom="12dp"
+                    android:inputType="number"/>
+
+                <EditText
+                    android:id="@+id/et_sugar"
+                    android:layout_width="match_parent"
+                    android:layout_height="54dp"
+                    android:hint="Blood Sugar"
+                    android:background="#EEF2FF"
+                    android:paddingStart="16dp"
+                    android:layout_marginBottom="18dp"
+                    android:inputType="numberDecimal"/>
+
+                <LinearLayout
+                    android:layout_width="match_parent"
+                    android:layout_height="wrap_content"
+                    android:orientation="horizontal">
+
+                    <Button
+                        android:id="@+id/btn_see_all_health"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_weight="1"
+                        android:layout_marginEnd="8dp"
+                        android:text="View Logs"
+                        android:textAllCaps="false"
+                        android:textStyle="bold"
+                        android:backgroundTint="#E2E8F0"
+                        android:textColor="#0F172A"
+                        app:cornerRadius="14dp"/>
+
+                    <Button
+                        android:id="@+id/btn_save_health"
+                        android:layout_width="0dp"
+                        android:layout_height="52dp"
+                        android:layout_weight="1"
+                        android:layout_marginStart="8dp"
+                        android:text="Save"
+                        android:textAllCaps="false"
+                        android:textStyle="bold"
+                        android:backgroundTint="#2563EB"
+                        android:textColor="#FFFFFF"
+                        app:cornerRadius="14dp"/>
+
+                </LinearLayout>
+
+            </LinearLayout>
+
+        </androidx.cardview.widget.CardView>
+
+    </ScrollView>
+
+    <!-- ARTICLES BUTTON -->
+    <Button
+        android:id="@+id/btn_go_articles"
+        android:layout_width="match_parent"
+        android:layout_height="56dp"
+        android:text="Health Articles"
+        android:textAllCaps="false"
+        android:textStyle="bold"
+        android:textSize="16sp"
+        android:backgroundTint="#0F172A"
+        android:textColor="#FFFFFF"
+        app:cornerRadius="18dp"/>
+
+</LinearLayout>
